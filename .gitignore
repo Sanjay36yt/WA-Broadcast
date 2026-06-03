@@ -1,0 +1,11 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+sessions/
+*.jpg
+config.json
+contacts.json
+send-history.json
+message-groups.json
+session-ses_1836.md
+tech_data.md
